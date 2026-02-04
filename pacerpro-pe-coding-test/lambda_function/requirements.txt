@@ -1,0 +1,2 @@
+# boto3 is available in AWS Lambda by default.
+# Add dependencies here if you introduce any.
